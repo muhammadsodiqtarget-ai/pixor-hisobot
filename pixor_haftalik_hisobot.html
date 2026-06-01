@@ -1,0 +1,101 @@
+
+<style>
+  .report-wrap { padding: 1.5rem 0; font-family: var(--font-sans); }
+  .header { margin-bottom: 1.5rem; }
+  .badge { display: inline-block; font-size: 12px; padding: 3px 10px; border-radius: var(--border-radius-md); background: var(--color-background-secondary); color: var(--color-text-secondary); border: 0.5px solid var(--color-border-tertiary); margin-bottom: 8px; }
+  .title { font-size: 22px; font-weight: 500; color: var(--color-text-primary); margin: 0 0 4px; }
+  .subtitle { font-size: 14px; color: var(--color-text-secondary); margin: 0; }
+  .section-label { font-size: 11px; font-weight: 500; text-transform: uppercase; letter-spacing: 0.06em; color: var(--color-text-tertiary); margin: 0 0 10px; }
+  .metrics-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 10px; margin-bottom: 1.5rem; }
+  .metric-card { background: var(--color-background-secondary); border-radius: var(--border-radius-md); padding: 14px 16px; }
+  .metric-label { font-size: 12px; color: var(--color-text-secondary); margin: 0 0 4px; }
+  .metric-value { font-size: 22px; font-weight: 500; color: var(--color-text-primary); margin: 0; }
+  .metric-sub { font-size: 12px; color: var(--color-text-tertiary); margin: 4px 0 0; }
+  .channel-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 1.5rem; }
+  .channel-card { background: var(--color-background-primary); border: 0.5px solid var(--color-border-tertiary); border-radius: var(--border-radius-lg); padding: 14px 16px; }
+  .channel-title { font-size: 13px; font-weight: 500; color: var(--color-text-primary); margin: 0 0 10px; display: flex; align-items: center; gap: 6px; }
+  .channel-row { display: flex; justify-content: space-between; font-size: 13px; padding: 3px 0; }
+  .channel-row span:first-child { color: var(--color-text-secondary); }
+  .channel-row span:last-child { font-weight: 500; color: var(--color-text-primary); }
+  .divider { height: 0.5px; background: var(--color-border-tertiary); margin: 1.25rem 0; }
+  .tasks-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .task-card { background: var(--color-background-primary); border: 0.5px solid var(--color-border-tertiary); border-radius: var(--border-radius-lg); padding: 14px 16px; }
+  .task-header { font-size: 13px; font-weight: 500; color: var(--color-text-primary); margin: 0 0 10px; display: flex; align-items: center; gap: 6px; }
+  .task-item { display: flex; align-items: flex-start; gap: 8px; font-size: 13px; color: var(--color-text-secondary); margin-bottom: 6px; line-height: 1.4; }
+  .dot-done { width: 6px; height: 6px; border-radius: 50%; background: #1D9E75; margin-top: 5px; flex-shrink: 0; }
+  .dot-plan { width: 6px; height: 6px; border-radius: 50%; background: #378ADD; margin-top: 5px; flex-shrink: 0; }
+  .dot-orange { width: 6px; height: 6px; border-radius: 50%; background: #EF9F27; margin-top: 5px; flex-shrink: 0; }
+  .next-week-banner { background: var(--color-background-info); border: 0.5px solid var(--color-border-info); border-radius: var(--border-radius-lg); padding: 14px 16px; }
+  .nw-title { font-size: 14px; font-weight: 500; color: var(--color-text-info); margin: 0 0 10px; display: flex; align-items: center; gap: 6px; }
+  .nw-item { display: flex; align-items: flex-start; gap: 8px; font-size: 13px; color: var(--color-text-secondary); margin-bottom: 6px; line-height: 1.4; }
+  @media (max-width: 480px) { .channel-grid, .tasks-grid { grid-template-columns: 1fr; } }
+</style>
+
+<div class="report-wrap">
+  <h2 class="sr-only">Pixor haftalik hisobot — 25-may dan 31-may gacha</h2>
+
+  <div class="header">
+    <span class="badge"><i class="ti ti-calendar" aria-hidden="true" style="font-size:13px; vertical-align:-1px; margin-right:4px"></i>25-may — 31-may, 2025</span>
+    <p class="title">Pixor — Haftalik hisobot</p>
+    <p class="subtitle">Target kampaniyasi natijalari va keyingi hafta rejalari</p>
+  </div>
+
+  <p class="section-label">Umumiy ko'rsatkichlar</p>
+  <div class="metrics-grid">
+    <div class="metric-card">
+      <p class="metric-label">Jami sarflangan</p>
+      <p class="metric-value">$56.54</p>
+      <p class="metric-sub">Leads + Traffic</p>
+    </div>
+    <div class="metric-card">
+      <p class="metric-label">Jami leads</p>
+      <p class="metric-value">13</p>
+      <p class="metric-sub">CPL: $3.24</p>
+    </div>
+    <div class="metric-card">
+      <p class="metric-label">Traffic natijalari</p>
+      <p class="metric-value">525</p>
+      <p class="metric-sub">CPR: $0.03</p>
+    </div>
+  </div>
+
+  <p class="section-label">Kanallar bo'yicha taqsimot</p>
+  <div class="channel-grid">
+    <div class="channel-card">
+      <p class="channel-title"><i class="ti ti-target" aria-hidden="true" style="font-size:16px; color: #D85A30"></i>Leads kampaniyasi</p>
+      <div class="channel-row"><span>Sarflandi</span><span>$42.16</span></div>
+      <div class="channel-row"><span>Leads soni</span><span>13</span></div>
+      <div class="channel-row"><span>CPL</span><span>$3.24</span></div>
+    </div>
+    <div class="channel-card">
+      <p class="channel-title"><i class="ti ti-users" aria-hidden="true" style="font-size:16px; color: #378ADD"></i>Traffic kampaniyasi</p>
+      <div class="channel-row"><span>Sarflandi</span><span>$14.38</span></div>
+      <div class="channel-row"><span>Natijalar</span><span>525</span></div>
+      <div class="channel-row"><span>CPR</span><span>$0.03</span></div>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <p class="section-label">Bu hafta bajarilgan ishlar</p>
+  <div class="tasks-grid" style="margin-bottom: 1.5rem;">
+    <div class="task-card">
+      <p class="task-header"><i class="ti ti-check" aria-hidden="true" style="font-size:16px; color:#1D9E75"></i>Tahlil va strategiya</p>
+      <div class="task-item"><span class="dot-done"></span><span>Operator analizi ko'rib chiqildi va maslahatlar berildi</span></div>
+      <div class="task-item"><span class="dot-done"></span><span>Auditoriya segmentlarga ajratildi — kreativlarni ko'paytirish uchun</span></div>
+      <div class="task-item"><span class="dot-done"></span><span>Ikki haftalik target bo'yicha plan tuzildi</span></div>
+    </div>
+    <div class="task-card">
+      <p class="task-header"><i class="ti ti-file-text" aria-hidden="true" style="font-size:16px; color:#534AB7"></i>Kontent</p>
+      <div class="task-item"><span class="dot-done"></span><span>Mijozlar uchun SMS shablon tayyorlandi</span></div>
+    </div>
+  </div>
+
+  <div class="next-week-banner">
+    <p class="nw-title"><i class="ti ti-arrow-right" aria-hidden="true" style="font-size:16px"></i>Keyingi hafta rejalari — 1–7 iyun</p>
+    <div class="nw-item"><span class="dot-plan"></span><span>Leads sonini plan bo'yicha oshirish</span></div>
+    <div class="nw-item"><span class="dot-plan"></span><span>Kreativlar yozish — ko'paytirish uchun yangi materiallar tayyorlash</span></div>
+    <div class="nw-item"><span class="dot-orange"></span><span>Syomka va montaj</span></div>
+    <div class="nw-item"><span class="dot-plan"></span><span>Operator analizidan kelib chiqib sotuv ssenariysi yozish va ishga tushirish</span></div>
+  </div>
+</div>
